@@ -1,5 +1,5 @@
 # Minimum required CMake version.
-cmake_minimum_required(VERSION 3.8)
+cmake_minimum_required(VERSION 3.10...4.2)
 
 # Project name and language.
 project(idlib-parsing-expressions CXX)

@@ -1,5 +1,5 @@
 # Minimum required CMake version.
-cmake_minimum_required (VERSION 3.8)
+cmake_minimum_required(VERSION 3.10...4.2)
 # Project name and settings.
 project(idlib-math-test CXX)
 message("building Idlib: Math Tests")

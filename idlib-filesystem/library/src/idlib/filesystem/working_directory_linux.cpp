@@ -29,8 +29,10 @@
 #include <memory>
 
 #include <unistd.h>
+#include <stdexcept>
 
 #include "idlib/filesystem/header.in"
+
 
 std::string get_working_directory_impl()
 {

@@ -1,5 +1,9 @@
 # Minimum required CMake version.
-cmake_minimum_required(VERSION 3.8)
+cmake_minimum_required(VERSION 3.10...4.2)
+
+# set policies globally for this subproject
+cmake_policy(SET CMP0072 NEW)
+cmake_policy(SET CMP0135 NEW)
 
 # Project name and language.
 project(idlib CXX)
@@ -7,6 +11,9 @@ message("building Idlib")
 
 # Enable/disable enables fetching of google test.
 # The value of this option can be set from the command-line by -Didlib-with-fetch-googletest=(ON|OFF).
+# make sure the FetchContent policy is NEW before we include it
+cmake_policy(SET CMP0135 NEW)
+
 option(idlib-with-fetch-googletest
        "enable/disable fetching of google test. ON enables the content fetch, OFF disables thsi content fetch. Initial value is ON."
        ON)
